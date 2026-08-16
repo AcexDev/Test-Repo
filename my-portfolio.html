@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Abdulrazaq - Backend Developer</title>
+</head>
+<body>
+
+<header>
+<h1>Muhammad Abdulrazaq</h1>
+<p>Backend Developer (Python / Django / DRF)</p>
+<p>Lagos / Ibadan, Nigeria</p>
+<p>Email: <a href="mailto:abdulrazaqm003@gmail.com">abdulrazaqm003@gmail.com</a></p>
+<p>Phone: +234 916 311 4032</p>
+<p>GitHub: <a href="https://github.com/AcexDev">github.com/AcexDev</a></p>
+</header>
+
+<hr>
+
+<nav>
+<ul>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#hackathons">Hackathons &amp; Competitions</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#skills">Technical Skills</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#interests">Interests</a></li>
+</ul>
+</nav>
+
+<hr>
+
+<section id="summary">
+<h2>Summary</h2>
+<p>
+Backend developer specializing in Python, Django, and Django REST Framework, with production
+experience on a live multi-vendor e-commerce marketplace and a portfolio of independently built
+APIs covering authentication, payments, and real-time features. On the founding engineering team
+at Stashorra, has diagnosed and resolved cross-domain authentication failures, caught a production
+security misconfiguration before release, and surfaced a payment-webhook logic bug in code review.
+Led backend development for an AI-powered scam detection platform as Backend Lead at the 234 AI
+Hackathon. Second-year Computer Science student at the University of Ibadan (CGPA 4.88/5.00), backed
+by hands-on experience in AI data annotation and hardware diagnostics.
+</p>
+</section>
+
+<hr>
+
+<section id="experience">
+<h2>Experience</h2>
+
+<article>
+<h3>Founding Backend Engineer &mdash; Stashorra (multi-vendor e-commerce marketplace)</h3>
+<p><em>Jun 2026 &ndash; Present</em></p>
+<p>Remote | One of two backend engineers on the founding team, reporting to the tech lead</p>
+<ul>
+<li>Diagnosed a Safari/iOS authentication failure caused by Safari's Intelligent Tracking Prevention blocking cross-site HttpOnly cookies between the separately hosted frontend (stashorra.com) and backend (stashorra.store); resolved it by building a CookieJWTAuthentication class with JWTAuthentication fallback chaining and fixing an underlying LoginView session bug.</li>
+<li>Identified and escalated a DEBUG=True production misconfiguration before it could expose sensitive data.</li>
+<li>Caught an operator-precedence bug in the Paystack webhook handler during code review, preventing a payment-verification defect from reaching production.</li>
+<li>Ran a full codebase review that surfaced an incorrect phone field type, dead code, and inert security configuration, feeding a cleanup backlog for the team.</li>
+<li>Works through a feature-branch to PR to peer-review to tech-lead-merge workflow; currently contributing to planning for the platform's next project phase.</li>
+</ul>
+</article>
+
+<article>
+<h3>AI Training Data Annotator &amp; Labeler &mdash; Freelance</h3>
+<p><em>2025 &ndash; Present</em></p>
+<ul>
+<li>Labeled NLP training datasets for text classification, named entity recognition (NER), and sentiment analysis across multiple annotation platforms.</li>
+<li>Provided RLHF preference annotations evaluating AI responses for accuracy, helpfulness, harmlessness, and instruction-following quality.</li>
+<li>Annotated image-text pairs and multimodal datasets supporting computer vision and vision-language model training pipelines.</li>
+<li>Maintained high inter-annotator agreement using Label Studio and proprietary platforms, delivering structured JSON and CSV exports at scale.</li>
+</ul>
+</article>
+
+<article>
+<h3>Device Repair Technician &mdash; Self-Employed</h3>
+<p><em>Ongoing</em></p>
+<ul>
+<li>Diagnosed and repaired laptops and smartphones for personal clients and referrals, including component replacement and motherboard troubleshooting.</li>
+<li>Managed customer device intake, fault identification, and hardware diagnostics across multiple device types.</li>
+</ul>
+</article>
+</section>
+
+<hr>
+
+<section id="hackathons">
+<h2>Hackathons &amp; Competitions</h2>
+
+<article>
+<h3>Backend Lead, 234Forge Team &mdash; 234 AI Hackathon</h3>
+<p><em>2025</em></p>
+<p>Led backend architecture and development for ShieldAI, a Nigerian-focused scam detection platform built with Django REST Framework and Gemini 2.0 Flash, including a community threat database, threat actor registry, and 3 core API endpoints.</p>
+</article>
+
+<article>
+<h3>CertVerify &mdash; OPay &amp; Google NICA 2026</h3>
+<p><em>2026</em></p>
+<p>Developed CertVerify, an AI-assisted forensic certificate verification platform for detecting fraudulent academic and professional credentials; produced the pitch deck, architecture documentation, and voiceover script for competition submission.</p>
+</article>
+</section>
+
+<hr>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<article>
+<h3>ShieldAI &mdash; Scam Detection Platform</h3>
+<p><em>Python | Django REST Framework | Gemini 2.0 Flash | PostgreSQL</em></p>
+<ul>
+<li>Built a Nigerian-focused scam detection platform with AI-powered analysis of suspicious messages and links, a community threat database, and a threat actor registry, exposed through 3 RESTful API endpoints.</li>
+</ul>
+</article>
+
+<article>
+<h3>Vota &mdash; Voting &amp; Polling Platform</h3>
+<p><em>Python | Django | PostgreSQL | Google OAuth</em></p>
+<ul>
+<li>Architected a multi-mode polling platform supporting election-style ballots, single-question polls, and multi-question surveys, with live vote tallies and percentage breakdowns that update without a page reload.</li>
+<li>Enforced voter integrity with unique_together database constraints and built dynamic formsets for multi-model form submission across Poll, Question, and Option models; integrated Google OAuth 2.0 via django-allauth.</li>
+</ul>
+</article>
+
+<article>
+<h3>Qartex &mdash; Ecommerce API</h3>
+<p><em>Python | Django REST Framework | Paystack | React</em></p>
+<ul>
+<li>Built a full e-commerce REST API using DRF ViewSets, routers, nested serializers, filtering, and pagination, consumed by a decoupled React frontend.</li>
+<li>Integrated the Paystack payment gateway with webhook handling for transaction verification, and implemented JWT authentication via SimpleJWT with token blacklisting.</li>
+</ul>
+</article>
+
+<article>
+<h3>LibroVault &mdash; Personal Book Library</h3>
+<p><em>Python | Django | Google Books API | Cloudinary | Render</em></p>
+<ul>
+<li>Deployed a full-stack book-tracking app with Cloudinary-backed media storage, async Google Books API search, and per-user reading progress tracking with full CRUD.</li>
+<li>Built user profiles, follow/follower groundwork, and full password reset via email; overhauled mobile responsiveness with sidebar toggle logic and horizontal scroll card layouts.</li>
+</ul>
+</article>
+
+<article>
+<h3>Additional Projects</h3>
+<ul>
+<li>Django Expense Tracker &mdash; personal finance app with full CRUD and real-time Chart.js visualisations of spending by category.</li>
+<li>University Admissions EDA &mdash; Pandas/Matplotlib/Seaborn analysis of academic-score and placement-tier correlations in a student admissions dataset.</li>
+</ul>
+</article>
+</section>
+
+<hr>
+
+<section id="skills">
+<h2>Technical Skills</h2>
+<dl>
+<dt>Backend</dt>
+<dd>Django, Django REST Framework (ViewSets &amp; Routers), SimpleJWT (auth &amp; token blacklisting), django-allauth (Google OAuth), ORM, Signals, Formsets, Celery, batch processing</dd>
+
+<dt>Languages</dt>
+<dd>Python, JavaScript (learning), Java (coursework), x86 Assembly</dd>
+
+<dt>Databases</dt>
+<dd>PostgreSQL, MySQL, SQLite, Neon Database</dd>
+
+<dt>APIs &amp; Services</dt>
+<dd>Google Books API, Google OAuth 2.0, Paystack API, Gemini 2.0 Flash, Groq, OpenRouter, Cloudinary</dd>
+
+<dt>Data &amp; AI</dt>
+<dd>Pandas, Matplotlib, Seaborn, data labeling &amp; annotation, NER, sentiment analysis, RLHF</dd>
+
+<dt>Frontend</dt>
+<dd>HTML, CSS, Bootstrap, vanilla JavaScript</dd>
+
+<dt>Tools &amp; Platforms</dt>
+<dd>Git, GitHub, VS Code, Render, Railway, Cloudflare Tunnel, WhiteNoise, Label Studio</dd>
+
+<dt>Hardware</dt>
+<dd>Laptop &amp; smartphone repair, motherboard diagnostics, component replacement, Windows &amp; Linux</dd>
+</dl>
+</section>
+
+<hr>
+
+<section id="education">
+<h2>Education</h2>
+
+<article>
+<h3>B.Sc. Computer Science (In Progress) &mdash; University of Ibadan, Faculty of Computing</h3>
+<p><em>2024 &ndash; 2029</em></p>
+<p>CGPA: 4.88 / 5.00</p>
+<p>Relevant coursework: Programming Fundamentals, Data Structures &amp; Algorithms, Software Engineering, Database Systems, Discrete Mathematics, Digital Systems, Differential Equations, Probability &amp; Statistics, Assembly Language, Cybersecurity.</p>
+</article>
+
+<article>
+<h3>West African Senior School Certificate (WASSCE) &mdash; Ansar-ud-Deen College</h3>
+<p><em>2018 &ndash; 2024</em></p>
+</article>
+</section>
+
+<hr>
+
+<section id="interests">
+<h2>Interests</h2>
+<p>Backend &amp; full-stack web development, AI systems &amp; data annotation, ethical/legal cybersecurity, mobile hardware &amp; benchmarking, embedded systems and hardware-software integration.</p>
+</section>
+
+<hr>
+
+<footer>
+<p>&copy; 2026 Muhammad Abdulrazaq. Built with plain HTML.</p>
+</footer>
+
+</body>
+</html>
